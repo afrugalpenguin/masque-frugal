@@ -6,3 +6,4 @@
 ## Dependencies: Masque
 
 Masque_Frugal.lua
+Masque_Frugal_Thin.lua
